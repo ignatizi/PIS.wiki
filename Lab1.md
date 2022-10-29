@@ -31,7 +31,7 @@
 - [ ] одноразовый (исследовательский)
 - [x] инкрементный (эволюционный)
 ## 1.4. Задача
-### 1.4.1. [Репозиторий] https://github.com/ignatizi/PIS.wiki.git
+### 1.4.1. [Репозиторий] (https://github.com/ignatizi/PIS.wiki.git)
 ### 1.4.2. [landing page](https://github.com/fdick/astemir.github.io/wiki/Seminar---%233)
 ### 1.4.3. 
 * *Кто:* Водянов И.Н.
