@@ -176,7 +176,7 @@
 ![image](https://user-images.githubusercontent.com/62177084/198844501-68d3ec0c-3978-47d0-bc6a-875a44f25652.png)
 
 ### 2.2 Диаграмма UML-Activity
-Участники: Программист
+### Участники: Программист
 ![image](https://user-images.githubusercontent.com/62177084/198845525-67860785-e3d0-4f8e-adb2-a0f70b26351a.png)
 
 ### 2.3 Прототип игры
