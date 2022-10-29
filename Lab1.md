@@ -170,17 +170,17 @@
 ## 2 Проектирование видеоигры
 
 ### 2.1 Диаграмма IDF0
-Участники: Архитектор, Программист
+#### Участники: Архитектор, Программист
 ![image](https://user-images.githubusercontent.com/62177084/198844447-c60c4ac6-b8ca-43c2-8251-a3bd38f44464.png)
 ![image](https://user-images.githubusercontent.com/62177084/198844486-9a1cbfe2-e0e6-43b2-aad8-d7b547dc7320.png)
 ![image](https://user-images.githubusercontent.com/62177084/198844501-68d3ec0c-3978-47d0-bc6a-875a44f25652.png)
 
 ### 2.2 Диаграмма UML-Activity
-### Участники: Программист
+#### Участники: Программист
 ![image](https://user-images.githubusercontent.com/62177084/198845525-67860785-e3d0-4f8e-adb2-a0f70b26351a.png)
 
 ### 2.3 Прототип игры
-Участники: Архитектор, Программист, Дизайнер, Технический писатель, Мастер
+#### Участники: Архитектор, Программист, Дизайнер, Технический писатель, Мастер
 ![gg_#4](https://user-images.githubusercontent.com/62177084/198845624-f3c09056-4919-4361-8317-f537e2f08dd8.gif)
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/62177084/198845784-38ed9983-d74c-4650-9130-57097de3a03d.gif)
 
